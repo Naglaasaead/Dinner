@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <!-- <link rel="stylesheet" href="index.min.css"> -->
+  <link rel="stylesheet" href="./CSS/index.css">
+  <script src="bootstrap.bundle.js"></script>
+ <link rel="icon" href="./images/burger.png" type="image/png">
+<title>What's For Dinner</title>
+</head>
+ <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top w-100">
+  <div class="container">
+    <a class="navbar-brand" href="#"><i class="fa-solid fa-utensils text-white mt-0 fs-6"></i></a>
+      <div class="d-flex flex-column ms-2">
+            <h5>What's For Dinner</h5>
+    <p class="text-bg-light">Your daily meal inspiration</p>
+      </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#"><i class="fa-solid fa-bookmark"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><i class="fa-solid fa-clock-rotate-left"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i></a>
+        </li>
+        <li>
+          <img src="avatar-2 (1).jpg" alt="" class="rounded-circle mt-1">
+        </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <section id="dinner-body">
+    <div class="container dinners">
+      <div class="row">
+        <div class="col-4 text-bg-info h-25 p-0 position-relative"> 
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600" id="recipe-img" alt=""  class="position-relative">
+          <div class="evaluation position-absolute  rounded-5 p-2">
+            <div class="d-flex g-3 "><i class="fa-solid fa-star text-warning "></i> 
+            <h6>
+    <span id="rate">4.6</span>
+    <span id="reviews">(278 reviews)</span>
+</h6></div>
+           
+          </div>
+            <div class="times position-absolute  translate-middle-x  w-75 bg-white rounded-4 p-3 d-flex justify-content-evenly align-items-center">
+              <div class="prep-time d-flex flex-column align-items-center text-center">
+                <i class="fa-solid fa-clock text-warning" >
+                </i>
+                <p >Prep Time</p>
+                <h6 id="prep">15 min</h6>
+              </div>
+
+               <div class="prep-time d-flex flex-column align-items-center text-center">
+                <i class="fa-solid fa-fire-burner text-danger"></i>
+                <p>Cook Time</p>
+                <h6 id="cook">20 min</h6>
+              </div>
+
+               <div class="prep-time d-flex flex-column align-items-center text-center">
+                <i class="fa-solid fa-people-group text-primary"></i>
+                <p>Servings</p>
+                <h6 id="serving">4 people</h6>
+              </div>
+             </div>
+        </div>
+      <div class="col-8">
+              <div class="data d-flex align-items-center  mt-4 ">
+                <div class="easy">Easy</div>
+              <div class="american">American</div>
+              </div>
+              <div class="BQ d-flex justify-content-start">
+                <h1 class="text-dark" id="title">BBQ Pulled Pork</h1>
+              <div class="icons ms-auto">
+                <i class="fa-solid fa-bookmark  bookmark bookmarks"></i>
+                <i class="fa-solid fa-share-nodes bookmark"></i>
+              </div>
+              </div>
+              <p class="slow" id="description">Slow-cooked tender pork in smoky barbecue sauce</p>
+               <div class="extend">
+              <div class="extend-time d-flex align-items-center p-3">
+                  <i class="fa-solid fa-triangle-exclamation text-warning me-3"></i>
+
+                  <div class="preparation">
+                      <p class="mb-1 fw-bold">Extended Preparation Time</p>
+                      <p class="mb-0">
+                          This recipe requires more than 45 minutes to prepare.
+                          Plan accordingly!
+                      </p>
+                  </div>
+              </div>
+              </div>
+                <div class="nav-tab">
+                  
+            <ul class="nav nav-tabs">
+
+            <li class="nav-item">
+              <button class="nav-link active"
+             
+                      data-bs-toggle="tab"
+                      data-bs-target="#home">
+                    <span><i class="fa-solid fa-list"></i></span> <span class="fs-6">Ingredients</span>
+              </button>
+            </li>
+
+            <li class="nav-item">
+              <button class="nav-link"
+                      data-bs-toggle="tab"
+                      data-bs-target="#about">
+                <span><i class="fa-solid fa-book-open font-p"></i></span><span class="fs-6 font-p"> Instruction</span>
+              </button>
+            </li>
+
+            <li class="nav-item">
+              <button class="nav-link"
+                      data-bs-toggle="tab"
+                      data-bs-target="#contact">
+                <span><i class="fa-solid fa-chart-pie font-p"></i></span><span class="fs-6 font-p">  Nutrition</span>
+              </button>
+            </li>
+
+              <li class="nav-item">
+              <button class="nav-link"
+                      data-bs-toggle="tab"
+                      data-bs-target="#tips">
+                <span><i class="fa-solid fa-lightbulb font-p"></i></span><span class="fs-6 font-p"> Chef`s Tips</span>
+              </button>
+            </li>
+
+          </ul>
+           <div class="tab-content mt-4">
+
+          <div class="tab-pane fade show active" id="home">
+             <div class="integradients" id="ingredients-list">
+                  <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-bg">1</p> <p class="fs-6  ">2 tablespoons green curry paste</p></div>
+              </div>
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-bg ">2</p> <p class="fs-6  ">400ml coconut milk</p></div>
+              </div>
+
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-bg">3</p> <p class="fs-6  ">300g chicken breast, sliced</p></div>
+              </div>
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-bg">4</p> <p class="fs-6  ">1 red bell pepper, sliced</p></div>
+              </div>
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-bg">5</p> <p class="fs-6  ">2 tablespoons green curry paste</p></div>
+              </div>
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-bg">6</p> <p class="fs-6  ">500ml béchamel sauce</p></div>
+              </div>
+
+               <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-bg">7</p> <p class="fs-6  ">100g parmesan cheese</p></div>
+              </div>
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-bg">8</p> <p class="fs-6  ">1 tablespoon palm sugar</p></div>
+              </div>
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-bg">9</p> <p class="fs-6  ">
+               Fresh Thai basil leaves</p></div>
+              </div>
+        
+            </div>
+              
+             <hr class="mt-5">
+             <button class="border-0  rounded-2  try" onclick="changeRecipe()"> <span><i class="fa-solid fa-recycle text-white px-2 fs-6" ></i></span>Try Another Recipe</button>
+
+          </div>
+
+          <div class="tab-pane fade" id="about">
+                 <div class="instructions" id="instructions-list">
+                  <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-instruction">1</p> <p class=" font-pp  ">Wash and dry romaine lettuce thoroughly. Tear into bite-sized pieces.</p></div>
+              </div>
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-instruction ">2</p> <p class="font-pp  ">Place lettuce in a large salad bowl.</p></div>
+              </div>
+
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-instruction">3</p> <p class="font-pp  ">Add Caesar dressing and toss until evenly coated.</p></div>
+              </div>
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-instruction">4</p> <p class="font-pp ">Add croutons and half the parmesan cheese. Toss gently.</p></div>
+              </div>
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-instruction">5</p> <p class="font-pp ">Top with remaining parmesan shavings and anchovies if using.</p></div>
+              </div>
+
+                <div class="ingred">
+                <div class=" d-flex px-1  justify-content-start align-items-center"><p class="span-instruction">6</p> <p class="font-pp  ">Serve immediately with lemon wedges and fresh black pepper.</p></div>
+              </div>
+
+        
+            </div>
+              
+             <hr class="mt-5">
+             <button onclick="changeRecipe()" class="border-0  rounded-2  try"> <span><i class="fa-solid fa-recycle text-white px-2 fs-6"></i></span>Try Another Recipe</button>
+
+          </div>
+
+          <div class="tab-pane fade" id="contact" id="tips">
+              <div class="row">
+                <div class="col-6">
+                  <div class="fire d-flex align-items-center m-2 ">
+                    <div class="fires mx-2"><i class="fa-solid fa-fire"></i></div>
+                    <h6 class="font-pp">Calories</h6>
+                    <h6 class=" ms-auto mb-0">680 kcal</h6>
+                  </div>
+
+                  <div class="fire d-flex align-items-center m-2  ">
+                    <div class="fires-carrot mx-2"><i class="fa-solid fa-carrot"></i></i></div>
+                    <h6 class="font-pp">Carbohydrates</h6>
+                    <h6 class=" ms-auto mb-0">58g</h6>
+                  </div>
+
+                  <div class="fire d-flex align-items-center m-2   ">
+                    <div class="fires-hot mx-2"><i class="fa-solid fa-pepper-hot"></i></div>
+                    <h6 class="font-pp">Fiber</h6>
+                    <h6 class=" ms-auto mb-0">6g</h6>
+                  </div>
+                  
+                </div>
+                <div class="col-6">
+                     <div class="fire d-flex align-items-center m-2 ">
+                    <div class="fires-dna mx-2"><i class="fa-solid fa-dna"></i></i></div>
+                    <h6 class="font-pp">Protein</h6>
+                    <h6 class=" ms-auto mb-0">34g</h6>
+                  </div>
+
+                  <div class="fire d-flex align-items-center m-2 ">
+                    <div class="fires-flame mx-2"><i class="fa-solid fa-fire-flame-simple"></i></div>
+                    <h6 class="font-pp">Fat</h6>
+                    <h6 class=" ms-auto mb-0">28g</h6>
+                  </div>
+
+                  <div class="fire d-flex align-items-center m-2 ">
+                    <div class="fires-cube mx-2"><i class="fa-regular fa-cube"></i></div>
+                    <h6 class="font-pp">Sodium</h6>
+                    <h6 class=" ms-auto mb-0">920mg</h6>
+                  </div>
+                  
+
+                </div>
+              </div>
+
+          </div>
+           
+          <div class="tab-pane fade" id="tips">
+             <div class="chef-tips">
+              <div class="cuts">
+                
+                <div class="cut d-flex justify-content-start p-3 ">
+                  <div class="true"><i class="fa-solid fa-check text-white"></i>
+                  </div>
+                  <p>Make bolognese sauce a day ahead for better flavor</p>
+                </div>
+
+                <div class="cut d-flex justify-content-start p-3">
+                  <div class="true"><i class="fa-solid fa-check text-white"></i>
+                  </div>
+                  <p>Keep heat high for authentic stir-fry texture</p>
+                </div>
+
+
+                <div class="cut d-flex justify-content-start p-3">
+                  <div class="true"><i class="fa-solid fa-check text-white"></i>
+                  </div>
+                  <p>Don't overcrowd the wok or vegetables will steam</p>
+                </div>
+
+
+                <div class="cut d-flex justify-content-start p-3 add">
+                  <div class="true"><i class="fa-solid fa-check text-white"></i>
+                  </div>
+                  <p>Add cashews or peanuts for extra crunch</p>
+                </div>
+              <hr class="mt-5 w-75">
+             <button class="border-0  rounded-2  try"  onclick="changeRecipe()"> <span><i class="fa-solid fa-recycle text-white px-2 fs-6"></i></span>Try Another Recipe</button>
+              </div>
+             </div>
+          </div>
+          </div>
+          </div>
+      
+      </div>
+      </div>
+    </div> 
+    
+  </section>
+</main>
+
+<script src="./JS/index.js"></script>
+</body>
+</html>
